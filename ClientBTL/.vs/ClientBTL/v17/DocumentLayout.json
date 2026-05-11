@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\BTL\\ClientBTL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC58076C-D9A8-4348-921A-DFC8FB8713B7}|ClientBTL\\ClientBTL.csproj|d:\\c#\\btl\\clientbtl\\clientbtl\\frmclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC58076C-D9A8-4348-921A-DFC8FB8713B7}|ClientBTL\\ClientBTL.csproj|solutionrelative:clientbtl\\frmclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC58076C-D9A8-4348-921A-DFC8FB8713B7}|ClientBTL\\ClientBTL.csproj|D:\\C#\\BTL\\ClientBTL\\clientbtl\\frmclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC58076C-D9A8-4348-921A-DFC8FB8713B7}|ClientBTL\\ClientBTL.csproj|solutionrelative:clientbtl\\frmclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmClient.cs",
+              "DocumentMoniker": "D:\\C#\\BTL\\ClientBTL\\ClientBTL\\frmClient.cs",
+              "RelativeDocumentMoniker": "ClientBTL\\frmClient.cs",
+              "ToolTip": "D:\\C#\\BTL\\ClientBTL\\ClientBTL\\frmClient.cs",
+              "RelativeToolTip": "ClientBTL\\frmClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:22:28.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmClient.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\BTL\\ClientBTL\\ClientBTL\\frmClient.cs",
+              "RelativeDocumentMoniker": "ClientBTL\\frmClient.cs",
+              "ToolTip": "D:\\C#\\BTL\\ClientBTL\\ClientBTL\\frmClient.cs [Design]",
+              "RelativeToolTip": "ClientBTL\\frmClient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:18:22.932Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

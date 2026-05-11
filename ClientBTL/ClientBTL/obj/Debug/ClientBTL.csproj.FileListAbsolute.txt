@@ -1,0 +1,11 @@
+D:\C#\BTL\ClientBTL\ClientBTL\bin\Debug\ClientBTL.exe.config
+D:\C#\BTL\ClientBTL\ClientBTL\bin\Debug\ClientBTL.exe
+D:\C#\BTL\ClientBTL\ClientBTL\bin\Debug\ClientBTL.pdb
+D:\C#\BTL\ClientBTL\ClientBTL\obj\Debug\ClientBTL.csproj.AssemblyReference.cache
+D:\C#\BTL\ClientBTL\ClientBTL\obj\Debug\ClientBTL.frmClient.resources
+D:\C#\BTL\ClientBTL\ClientBTL\obj\Debug\ClientBTL.Properties.Resources.resources
+D:\C#\BTL\ClientBTL\ClientBTL\obj\Debug\ClientBTL.csproj.GenerateResource.cache
+D:\C#\BTL\ClientBTL\ClientBTL\obj\Debug\ClientBTL.csproj.CoreCompileInputs.cache
+D:\C#\BTL\ClientBTL\ClientBTL\obj\Debug\ClientBTL.exe
+D:\C#\BTL\ClientBTL\ClientBTL\obj\Debug\ClientBTL.pdb
+D:\C#\BTL\ClientBTL\ClientBTL\obj\Debug\ClientBTL.exe.config

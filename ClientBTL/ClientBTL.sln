@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientBTL", "ClientBTL\ClientBTL.csproj", "{BC58076C-D9A8-4348-921A-DFC8FB8713B7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC58076C-D9A8-4348-921A-DFC8FB8713B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC58076C-D9A8-4348-921A-DFC8FB8713B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC58076C-D9A8-4348-921A-DFC8FB8713B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC58076C-D9A8-4348-921A-DFC8FB8713B7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8E695AF1-A3BC-40D6-B150-2D9A579B624E}
+	EndGlobalSection
+EndGlobal

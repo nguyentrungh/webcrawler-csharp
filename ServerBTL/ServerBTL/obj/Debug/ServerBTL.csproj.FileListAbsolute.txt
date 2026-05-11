@@ -1,0 +1,15 @@
+D:\C#\BTL\ServerBTL\ServerBTL\bin\Debug\ServerBTL.exe.config
+D:\C#\BTL\ServerBTL\ServerBTL\bin\Debug\ServerBTL.exe
+D:\C#\BTL\ServerBTL\ServerBTL\bin\Debug\ServerBTL.pdb
+D:\C#\BTL\ServerBTL\ServerBTL\obj\Debug\ServerBTL.csproj.AssemblyReference.cache
+D:\C#\BTL\ServerBTL\ServerBTL\obj\Debug\ServerBTL.frmServer.resources
+D:\C#\BTL\ServerBTL\ServerBTL\obj\Debug\ServerBTL.Properties.Resources.resources
+D:\C#\BTL\ServerBTL\ServerBTL\obj\Debug\ServerBTL.csproj.GenerateResource.cache
+D:\C#\BTL\ServerBTL\ServerBTL\obj\Debug\ServerBTL.csproj.CoreCompileInputs.cache
+D:\C#\BTL\ServerBTL\ServerBTL\obj\Debug\ServerBTL.exe
+D:\C#\BTL\ServerBTL\ServerBTL\obj\Debug\ServerBTL.pdb
+D:\C#\BTL\ServerBTL\ServerBTL\bin\Debug\HtmlAgilityPack.dll
+D:\C#\BTL\ServerBTL\ServerBTL\bin\Debug\HtmlAgilityPack.pdb
+D:\C#\BTL\ServerBTL\ServerBTL\bin\Debug\HtmlAgilityPack.xml
+D:\C#\BTL\ServerBTL\ServerBTL\obj\Debug\ServerBTL.exe.config
+D:\C#\BTL\ServerBTL\ServerBTL\obj\Debug\ServerBTL.csproj.Up2Date
